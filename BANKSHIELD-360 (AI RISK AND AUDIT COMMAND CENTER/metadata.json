@@ -1,0 +1,5 @@
+{
+  "name": "BankShield 360 – AI Risk & Audit Command Center",
+  "description": "An AI-powered dashboard that helps bankers manage loan risks before, during, and after loan disbursement. It features a Loan Stress Test Simulator, an NPA Early Warning System, and a Smart Audit Bot to provide a comprehensive risk and audit command center.",
+  "requestFramePermissions": []
+}
